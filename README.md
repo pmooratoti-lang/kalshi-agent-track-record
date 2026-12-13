@@ -12,3 +12,11 @@ that the fingerprints it prints for the rows up to each date appear here, in a c
 or before that date. A match proves those rows were not changed afterwards.
 
 `demo/` is Kalshi's test exchange (placeholder prices; not evidence of profit). `prod/` is real money.
+
+## Corrections
+
+History here is never rewritten; mistakes are corrected by later commits and listed below.
+
+- **2026-12-13:** commits `7b98c9e` to `0f48483` (07:02 to 07:03 US Eastern) contain seals produced by the
+  agent's automated tests, published by a bug, not seals of the real records. The next commit restores
+  the real `demo/seals.csv`. The code now refuses to publish any seal file other than the real account's.
